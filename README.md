@@ -1,18 +1,14 @@
-# Project Ragnarok — Closed Alpha Portal
+# Faraldr — Public playtest portal
 
-This repository currently contains the playtest landing page only. The Godot game build will be uploaded as a GitHub Release after the next approved Codex build.
+Faraldr is a Viking survival game in development. This public repository hosts the website, downloadable Windows builds, release notes and player feedback. Game development source is not part of this portal.
 
-## Website
+## Play
+The first public Faraldr build is in preparation. The website will offer a download only when a published Faraldr release contains an uploaded Windows x64 ZIP. Earlier Project Ragnarok releases are historical prototypes, not current Faraldr builds.
 
-- `index.html` is a standalone static landing page.
-- The code word is `awesome`.
-- The download button is intentionally disabled until a tested release is available.
-- The code-word gate is **not secure authentication**: anyone with access to the website source can find the word, and public release assets can be downloaded directly.
+## Release process
+See [release checklist](docs/FARALDR-PUBLIC-RELEASE.md) and [release notes template](RELEASE_NOTES_TEMPLATE.md).
 
-## Publishing
+## Feedback
+Use GitHub Issues. Include the game version, reproduction steps, expected and actual behaviour. Do not attach credentials or personal information.
 
-GitHub Pages is **not enabled by committing files**. Configure Pages in repository Settings → Pages when ready. The repository is currently private; GitHub Pages availability and public visibility depend on account/plan and repository settings. Do not make the repository public without deciding whether its contents should be public.
-
-## Next playtest release
-
-Have Codex export a Windows release build, test the standalone executable and save data, package it as a ZIP, then create a versioned GitHub Release. Update `index.html` with the approved release download URL and feedback instructions. Do not commit the Godot source or secrets as part of the release process.
+All game features, platform support and compatibility are subject to the individual release notes.
