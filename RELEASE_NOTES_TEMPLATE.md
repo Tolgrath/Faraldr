@@ -1,27 +1,24 @@
-# Project Ragnarok — Official Release Notes Template
+# Faraldr release notes template
 
-Use this format for EVERY published game build so the website Dev Log automatically displays organized bullet lists.
-
-Release title: `Project Ragnarok vX.YY — [Build Name]`
-Tag: `vX.YY-playtest` for alpha playtests, or `vX.YY` for stable releases.
+Title: Faraldr vX.Y.Z — Public Pre-Alpha
+Tag: faraldr-vX.Y.Z (use a unique tag for each published build)
+Asset: Faraldr-vX.Y.Z-Windows-x64.zip
 
 ## Added
-- [New feature actually present in the published ZIP]
-- [New gameplay or content]
+- Verified features in the actual published package.
 
 ## Changed
-- [Existing behaviour, controls, UI, art, or balance that changed]
+- Gameplay, controls or presentation changes.
 
 ## Fixed
-- [Confirmed fixed bug, ideally with test performed]
+- Confirmed fixes.
 
-## Known Issues
-- [Outstanding limitation or incomplete system, if any]
+## Known issues
+- Incomplete or unverified functionality, including multiplayer if applicable.
 
-Rules:
-- Use one bullet per meaningful change; omit empty categories.
-- Be accurate: separate implemented, verified changes from planned work.
-- Mention gameplay-affecting changes and relevant compatibility notes.
-- Publish notes in the GitHub Release description, not only in a commit, draft, or Codex report.
-- The public website reads the release description automatically; no manual website update is needed.
-- Do not mark an experimental test build as a completed milestone.
+## Installation
+- Extract the complete ZIP to a writable folder and launch Faraldr.exe.
+- State save compatibility, supported platforms and verified hardware requirements (or note that these are not established).
+- Include ZIP SHA-256 and size.
+
+Only publish after owner approval, package testing and redistribution checks. The website uses published Faraldr-tagged releases with a matching Windows asset; historical Ragnarok tags are excluded.
