@@ -77,20 +77,14 @@
 .release-info li{margin:.5em 0}
 a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}
 [hidden]{display:none!important}
-/* Approved pixel-art key visual, kept separate from the access and release logic. */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,420px);align-items:center;justify-content:center;gap:24px 40px;padding:clamp(36px,6vw,90px) clamp(20px,6vw,96px) 38px;background:radial-gradient(ellipse at 75% 40%,#25394b,#07121e 72%);min-height:0}
-.hero-main{max-width:740px;min-width:0}
-.hero .title{font-size:clamp(3.1rem,7vw,7.2rem);overflow-wrap:anywhere}
-.hero-art{margin:0;justify-self:center;width:min(100%,360px);border:1px solid #65798c;box-shadow:0 18px 45px #0009;background:#142638}
-.hero-art img{display:block;width:100%;height:auto;image-rendering:pixelated}
-.hero-art figcaption{padding:8px 10px;font-size:.72rem;color:#c6cdd2;letter-spacing:.12em;background:#07121e}
-.hero .features{grid-column:1/-1;width:100%}
-@media(max-width:850px){.hero{grid-template-columns:1fr;padding:48px 18px 30px;gap:24px}.hero-art{width:min(72vw,300px)}.hero .title{font-size:clamp(3rem,12vw,6rem)}}
+/* Decorative art only: no layout or interaction changes. */
+.hero{background:radial-gradient(ellipse at 50% 20%,#25394b,#07121e 75%)}
+.hero::before{background:linear-gradient(90deg,#07121e 0%,#07121eeb 36%,#07121e88 60%,transparent 100%),linear-gradient(0deg,#07121e 0%,transparent 24%),url('assets/faraldr-viking.webp') right center/auto 100% no-repeat;pointer-events:none;image-rendering:pixelated}
+@media(max-width:750px){.hero::before{background:linear-gradient(90deg,#07121edb,#07121e88),linear-gradient(0deg,#07121e,transparent 40%),url('assets/faraldr-viking.webp') center top/auto 100% no-repeat}}
 </style></head>
 <body><header class="site-header"><a class="brand" href="#home" aria-label="Faraldr home"><span class="brand-mark">ᛟ</span><span class="brand-name">FARALDR</span></a><nav class="nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#game">Game</a><a href="#roadmap">Roadmap</a><a href="#guide">Guide</a><a href="#feedback">Feedback</a><a href="#devlog">Dev Log</a></nav><span class="alpha">CLOSED PRE-ALPHA</span></header>
 <main><section class="hero" id="home"><div class="hero-main"><div class="emblem" aria-hidden="true">ᛟ</div><h1 class="title">FARALDR</h1><div class="subtitle">BUILD YOUR REFUGE. GATHER YOUR PEOPLE. SURVIVE THE INFECTED.</div>
 <div class="gate" id="access-gate"><h2>PLAYTEST ACCESS</h2><form class="form" id="access-form"><input id="access-code" type="password" placeholder="Enter Access Code..." autocomplete="off" aria-label="Access code" required><button type="submit">UNLOCK</button></form><div class="error" id="access-error" role="status" aria-live="polite"></div></div><div class="gate" id="release-gate" hidden><h2 id="release-heading">FIRST PUBLIC PLAYTEST — IN PREPARATION</h2><p id="release-summary" role="status">The first Faraldr Windows build is being prepared. Downloads will appear here when an approved public release is published.</p><button type="button" class="action disabled" id="download-pending" disabled>DOWNLOAD COMING SOON</button><a class="action" id="latest-download" hidden>DOWNLOAD FOR WINDOWS</a><p class="fine">Windows x64 · Early development · Bugs and incomplete features are expected.</p><a class="secondary" id="latest-notes" hidden>Release notes</a><button type="button" class="secondary" id="access-lock">LOCK AGAIN</button></div></div>
-<figure class="hero-art"><img src="assets/faraldr-viking.webp" width="120" height="160" alt="Pixel-art Viking shieldmaiden holding a battle axe beneath a moonlit Nordic sky"></figure>
 <div class="features" id="game"><article class="feature"><div class="symbol">⌂</div><h3>BUILD</h3><p>Shape the land and construct a Viking refuge.</p></article><article class="feature"><div class="symbol">⚒</div><h3>SURVIVE</h3><p>Explore, gather resources and craft equipment.</p></article><article class="feature"><div class="symbol">♟</div><h3>RECRUIT</h3><p>Grow a settlement as survivor systems develop.</p></article><article class="feature"><div class="symbol">☣</div><h3>FIGHT</h3><p>Face infected threats and the consequences of survival.</p></article></div></section>
 <section class="roadmap-wrap" id="roadmap"><div class="roadmap-inner"><div class="roadmap-eyebrow">THE JOURNEY AHEAD</div><h2 class="roadmap-title">DEVELOPMENT ROADMAP</h2><p class="roadmap-intro">These are development goals, not a list of completed features. No release dates are promised.</p><div class="roadmap-grid">
 <article class="roadmap-card"><div class="roadmap-heading"><span class="roadmap-version">SURVIVAL</span><h3>Build &amp; Explore</h3></div><ul><li>Resource gathering and crafting</li><li>Terrain shaping and construction</li><li>Combat, injuries and plague</li></ul></article>
